@@ -1,0 +1,691 @@
+hub EpiMapCustom
+shortLabel EpiMap release v0.9 (Custom TrackHub)
+longLabel Custom trackHub per mark and sample group tracks for EpiMap v0.9
+useOneFile on
+email cboix@mit.edu
+
+
+genome hg19
+
+track EpiMapBWSig
+compositeTrack on
+shortLabel All Signal Tracks
+longLabel All observed and imputed signal tracks from EpiMap
+group epimap
+subGroup1 view Views Sig=Signal
+subGroup2 sampleType Sample_Type BSS01267=MG63 BSS01397=osteoblast BSS01550=SJSA1
+subGroup3 assayType Assay_Type  CTCF=CTCF DNase-seq=DNase-seq H3K27ac=H3K27ac H3K27me3=H3K27me3 H3K36me3=H3K36me3 H3K4me1=H3K4me1 H3K4me3=H3K4me3 H3K9me3=H3K9me3 ATAC-seq=ATAC-seq RAD21=RAD21 SMC3=SMC3
+subGroup4 dataType Data_Type Observed=Observed Imputed=Imputed
+subGroup5 donor Donor  ENCDO271AAA,ENCDO834SRG=ENCDO271AAA,ENCDO834SRG ENCDO197NLG=ENCDO197NLG ENCDO987OSE=ENCDO987OSE
+dimensions dimensionX=assayType dimensionY=sampleType dimA=dataType dimB=donor
+filterComposite on
+sortOrder cellType=+ assayType=+ donor=+
+dragAndDrop on
+visibility hide
+priority 21
+type bed 3
+noInherit on
+
+track EpiMapBWSigView
+shortLabel Signal
+view Sig
+maxHeightPixels 64:32:16
+parent EpiMapBWSig
+type bigWig
+visibility dense
+
+track BW_BSS01267_DNase-seq_Obs
+shortLabel Obs OSTEOSARCOMA
+longLabel BSS01267 DNase-seq MG63 (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_DNase-seq_BSS01267.sub_VS_Uniform_BKG_CONTROL_36_50000000.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=DNase-seq dataType=Observed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_CTCF_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 CTCF MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_CTCF.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=CTCF dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_RAD21_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 RAD21 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_RAD21.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=RAD21 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_SMC3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 SMC3 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_SMC3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=SMC3 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K4me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K4me3 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K4me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K4me3 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_ATAC-seq_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 ATAC-seq MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_ATAC-seq.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=ATAC-seq dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K27ac_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K27ac MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K27ac.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K27ac dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K27me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K27me3 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K27me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K27me3 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K36me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K36me3 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K36me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K36me3 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K4me1_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K4me1 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K4me1.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K4me1 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01267_H3K9me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01267 H3K9me3 MG63 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01267_H3K9me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="MG63" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO987OSE"
+subGroups view=Sig sampleType=BSS01267 assayType=H3K9me3 dataType=Imputed donor=ENCDO987OSE
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K27ac_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K27ac osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K27ac.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K27ac dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K27ac_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K27ac osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K27ac_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K27ac dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K27me3_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K27me3 osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K27me3_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K27me3 dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K36me3_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K36me3 osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K36me3_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K36me3 dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K4me1_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K4me1 osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K4me1_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K4me1 dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_ATAC-seq_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 ATAC-seq osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_ATAC-seq.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=ATAC-seq dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_DNase-seq_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 DNase-seq osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_DNase-seq.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=DNase-seq dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_CTCF_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 CTCF osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_CTCF_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=CTCF dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_DNase-seq_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 DNase-seq osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_DNase-seq_BSS01397.sub_VS_Uniform_BKG_CONTROL_36_50000000.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=DNase-seq dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_CTCF_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 CTCF osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_CTCF.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=CTCF dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_RAD21_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 RAD21 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_RAD21.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=RAD21 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_SMC3_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 SMC3 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_SMC3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=SMC3 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K4me3_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K4me3 osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K4me3_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K4me3 dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K9me3_Obs
+shortLabel Obs OSTEOBLAST
+longLabel BSS01397 H3K9me3 osteoblast (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_H3K9me3_BSS01397.sub_VS_FINAL_WCE_BSS01397.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K9me3 dataType=Observed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K4me3_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K4me3 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K4me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K4me3 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K9me3_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K9me3 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K9me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K9me3 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K27me3_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K27me3 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K27me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K27me3 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K36me3_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K36me3 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K36me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K36me3 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01397_H3K4me1_Imp
+shortLabel Imp OSTEOBLAST
+longLabel BSS01397 H3K4me1 osteoblast (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01397_H3K4me1.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 111,183,235
+metadata "Epigenome ShortName"="OSTEOBLAST" "Epigenome FullName"="osteoblast" "Group"="<span style="color:#6FB7EB">Bone</span>" "Type"="primary cell" "Sex"="unknown/mixed" "Donor"="ENCDO271AAA,ENCDO834SRG"
+subGroups view=Sig sampleType=BSS01397 assayType=H3K4me1 dataType=Imputed donor=ENCDO271AAA,ENCDO834SRG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K27me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K27me3 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K27me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K27me3 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K4me1_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K4me1 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K4me1.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K4me1 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K4me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K4me3 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K4me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K4me3 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K36me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K36me3 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K36me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K36me3 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_ATAC-seq_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 ATAC-seq SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_ATAC-seq.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=ATAC-seq dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K9me3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K9me3 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K9me3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K9me3 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_H3K27ac_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 H3K27ac SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_H3K27ac.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=H3K27ac dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_DNase-seq_Obs
+shortLabel Obs OSTEOSARCOMA
+longLabel BSS01550 DNase-seq SJSA1 (Observed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/observed/FINAL_DNase-seq_BSS01550.sub_VS_Uniform_BKG_CONTROL_36_50000000.pval.signal.bedgraph.gz.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=DNase-seq dataType=Observed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_RAD21_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 RAD21 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_RAD21.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=RAD21 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_SMC3_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 SMC3 SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_SMC3.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=SMC3 dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
+
+track BW_BSS01550_CTCF_Imp
+shortLabel Imp OSTEOSARCOMA
+longLabel BSS01550 CTCF SJSA1 (Imputed)
+bigDataUrl https://epigenome.wustl.edu/epimap/data/imputed/impute_BSS01550_CTCF.bigWig
+type bigWig 0 30
+viewLimits 0.0:30.0
+noInherit on
+autoScale on
+yLineOnOff on
+maxHeightPixels 64:32:16
+priority 1
+color 0,0,0
+metadata "Epigenome ShortName"="OSTEOSARCOMA" "Epigenome FullName"="SJSA1" "Group"="<span style="color:#000000">Cancer</span>" "Type"="cell line" "Sex"="male" "Donor"="ENCDO197NLG"
+subGroups view=Sig sampleType=BSS01550 assayType=CTCF dataType=Imputed donor=ENCDO197NLG
+parent EpiMapBWSigView off
